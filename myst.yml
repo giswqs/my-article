@@ -1,6 +1,7 @@
 version: 1
 project:
-  title: Article Title
+  title: GeoAI with Python
+  subtitle: A Gentle Introduction
   # authors:
   #   - name: Author Name
   copyright: '2026'
