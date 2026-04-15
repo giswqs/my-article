@@ -2,7 +2,7 @@
 title: Article Title
 short_title: Article
 authors:
-  - name: First Author
+  - name: Qiusheng Wu
     affiliations:
       - affiliation-one
     orcid: 0000-0000-0000-0001
@@ -61,7 +61,7 @@ on tools from the scientific Python ecosystem, including NumPy
 [@harris2020array], SciPy [@virtanen2020scipy], and Matplotlib
 [@hunter2007matplotlib]. For a broader introduction to data analysis in
 Python, see @mckinney2022python, which builds on ideas introduced by
-@mckinney2010data for reproducible scientific computing.
+@mckinney2010data for reproducible scientific computing. GeoAI with Python is a Python package for integrating artificial intelligence with geospatial data analysis and visualization [@wu2026geoai].
 
 ```{code-cell} ipython3
 print("Hello, World!")
@@ -69,7 +69,7 @@ print("Hello, World!")
 
 ## Key Tools
 
-The table below shows an overview of the key tools used in this article.
+The table below shows an overview of the key tools used in this article ({numref}`tab-tools`).
 
 ```{list-table} Overview of key tools.
 :header-rows: 1
@@ -92,6 +92,27 @@ The table below shows an overview of the key tools used in this article.
   - 1.8
 ```
 
+{numref}`tab-geoai` shows an overview of the features of GeoAI with Python.
+
+
+```{list-table} Overview of GeoAI with Python.
+:header-rows: 1
+:name: tab-geoai
+
+* - Feature
+  - Description
+  - Version
+* - Geospatial Data Analysis
+  - Analyze geospatial data
+  - 0.1.0
+* - Geospatial Data Visualization
+  - Visualize geospatial data
+  - 0.1.0
+* - Geospatial Data Analysis
+  - Analyze geospatial data
+  - 0.1.0
+```
+
 # Installation
 
 This section covers how to set up your environment.
@@ -111,6 +132,15 @@ pip install numpy matplotlib
 ```{code-cell} ipython3
 import sys
 print(f"Python version: {sys.version}")
+```
+
+```{code-cell} ipython3
+import geoai
+print(f"GeoAI version: {geoai.__version__}")
+```
+
+```{code-cell} ipython3
+print(f"GeoAI version: {geoai.__version__}")
 ```
 
 # Example
